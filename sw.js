@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fmk-portal-v4';
+const CACHE_NAME = 'fmk-portal-v5';
 const urlsToCache = [
     '.',
     'index.html',
@@ -20,8 +20,7 @@ const urlsToCache = [
     'ishlab_chiqarish/index.html',
     'soliq/index.html',
     'buxgalteriya/index.html',
-    'korxona_profili/index.html',
-    'AMALIY_VAZIFALAR.html'
+    'korxona_profili/index.html'
 ];
 
 self.addEventListener('install', (event) => {
